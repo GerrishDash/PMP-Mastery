@@ -1,4 +1,4 @@
-const CACHE_NAME = 'pmp-mastery-v191';
+const CACHE_NAME = 'pmp-mastery-v192';
 const ASSETS = [
   './index.html',
   './styles.css',
